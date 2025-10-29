@@ -43,35 +43,34 @@ Copy code
 
 ## 🧪 Running Tests
 
-To run automated tests for this project:
-
 1. (Optional) Create and activate a virtual environment:
 
-```bash
+```powershell
 python -m venv venv
-# Linux/macOS
-source venv/bin/activate
 # Windows
 venv\Scripts\activate
+# Linux/macOS
+source venv/bin/activate
 Install pytest:
 
-bash
+powershell
 Copy code
 pip install pytest
 Run all tests:
 
-bash
+powershell
 Copy code
 pytest
 🎮 How to Play
 Run the game:
 
-bash
+powershell
 Copy code
 python game.py
-Enter rock, paper, or scissors to play.
+Enter one of the following when prompted: rock, paper, or scissors.
 
-Try uppercase inputs like ROCK or Paper — they work too.
+You can enter uppercase or mixed-case letters (e.g., ROCK, Paper).
 
 Enter quit to exit the game.
 
+The program will show the computer's choice and update your score after each round.
