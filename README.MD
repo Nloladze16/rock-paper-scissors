@@ -34,3 +34,8 @@ Play against the computer and keep track of your wins, losses, and ties.
 
 ```powershell
 pip install pytest
+
+2. Run all tests:
+
+```powershell
+pytest
