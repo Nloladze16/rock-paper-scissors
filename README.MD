@@ -28,49 +28,9 @@ Play against the computer and keep track of your wins, losses, and ties.
 
 ---
 
-## 🗂 Project Structure
-
-rock-paper-scissors/
-├── game.py
-└── test/
-├── init.py
-└── test_game.py
-
-yaml
-Copy code
-
----
-
 ## 🧪 Running Tests
 
-1. (Optional) Create and activate a virtual environment:
+1. Install pytest:
 
 ```powershell
-python -m venv venv
-# Windows
-venv\Scripts\activate
-# Linux/macOS
-source venv/bin/activate
-Install pytest:
-
-powershell
-Copy code
 pip install pytest
-Run all tests:
-
-powershell
-Copy code
-pytest
-🎮 How to Play
-Run the game:
-
-powershell
-Copy code
-python game.py
-Enter one of the following when prompted: rock, paper, or scissors.
-
-You can enter uppercase or mixed-case letters (e.g., ROCK, Paper).
-
-Enter quit to exit the game.
-
-The program will show the computer's choice and update your score after each round.
